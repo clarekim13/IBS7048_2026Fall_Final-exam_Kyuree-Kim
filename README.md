@@ -67,7 +67,7 @@ It writes every figure to `figures/` and every table to `results/`.
 
 | Package | Version |
 |---|---|
-| R | [4.x.x] |
+| R | [4.6.1] |
 | tidyverse | [2.0.0] |
 | patchwork | [1.3.2] |
 | vegan | [2.7.6] |
