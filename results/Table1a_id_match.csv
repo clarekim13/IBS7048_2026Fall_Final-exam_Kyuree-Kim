@@ -1,0 +1,4 @@
+comparison,same_set,same_order
+counts rows vs metadata,TRUE,FALSE
+counts cols vs taxonomy,TRUE,FALSE
+counts cols vs FASTA,TRUE,FALSE

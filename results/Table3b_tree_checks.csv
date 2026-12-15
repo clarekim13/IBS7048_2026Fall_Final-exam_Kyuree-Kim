@@ -1,0 +1,8 @@
+check,value
+rooted,1
+branch lengths finite,1
+branch lengths >= 0,1
+tips match count table,1
+n tips,64
+n ASVs in counts,64
+phyloseq ntaxa after combining,64

@@ -1,0 +1,6 @@
+object,n,unique,missing
+counts_samples,48,TRUE,0
+metadata,48,TRUE,0
+counts_ASVs,64,TRUE,0
+taxonomy,64,TRUE,0
+fasta,64,TRUE,0

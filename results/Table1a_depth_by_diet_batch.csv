@@ -1,0 +1,5 @@
+diet,batch,n,median_depth,min_depth,max_depth
+Control,A,18,4375,2849,8902
+Control,B,6,12169.5,6692,21576
+Fiber,A,6,4553.5,2971,6847
+Fiber,B,18,10769,4339,22000
